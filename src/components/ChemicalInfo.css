@@ -1,0 +1,129 @@
+/* ================================
+   SECTION
+================================ */
+.chemical-info {
+  padding: 40px 0;
+  /* background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); */
+}
+
+/* GRID */
+.chemical-info__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 90px;
+}
+
+/* ================================
+   IMAGE
+================================ */
+.chemical-info__image-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.chemical-info__image-card {
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 18px;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.18);
+  max-width: 550px;
+}
+
+.chemical-info__image-card img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+/* ================================
+   CONTENT
+================================ */
+.chemical-info__badge {
+  display: inline-block;
+  font-size: 13px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: #22689e; /* blue accent for chemical */
+  margin-bottom: 16px;
+}
+
+.chemical-info__content h2 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 20px;
+  line-height: 1.25;
+}
+
+.chemical-info__content p {
+  font-size: 16px;
+  line-height: 1.85;
+  color: #475569;
+  max-width: 620px;
+  /* margin-bottom: 32px; */
+}
+
+/* CHECKLIST */
+.chemical-info__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.chemical-info__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 16px;
+  color: #0f172a;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.chemical-info__list svg {
+  color: #22689e;
+  font-size: 20px;
+  margin-top: 3px;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 991px) {
+  .chemical-info__grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .chemical-info__content h2 {
+    font-size: 34px;
+  }
+
+  .chemical-info__image-card {
+    max-width: 380px;
+  }
+}
+
+/* REVERSE GRID */
+.chemical-info--reverse .chemical-info__grid {
+  grid-template-columns: 1.2fr 1fr;
+}
+
+/* Move image to right */
+.chemical-info--reverse .chemical-info__image-wrap {
+  order: 2;
+}
+
+/* Move content to left */
+.chemical-info--reverse .chemical-info__content {
+  order: 1;
+}
+
+/* Mobile: reset order */
+@media (max-width: 991px) {
+  .chemical-info--reverse .chemical-info__image-wrap,
+  .chemical-info--reverse .chemical-info__content {
+    order: unset;
+  }
+}

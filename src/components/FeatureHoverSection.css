@@ -1,0 +1,242 @@
+/* ===============================
+   SECTION
+================================ */
+.feature-section {
+  padding: 60px 0;
+  background: #ffffff;
+}
+
+
+
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 80px;
+  align-items: flex-start; /* important for sticky */
+}
+
+/* ===============================
+   LEFT IMAGE (STICKY)
+================================ */
+.feature-image {
+  position: sticky;          /* 🔥 KEY */
+  top: 120px;                /* adjust if header height differs */
+  width: 100%;
+  height: 600px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.18);
+}
+
+/* IMAGE STACK */
+.feature-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 18px;
+
+  opacity: 0;
+  transform: translateY(16px) scale(1.02);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+/* ACTIVE IMAGE */
+.feature-image img.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  z-index: 2;
+}
+
+/* ===============================
+   RIGHT CONTENT
+================================ */
+.feature-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* EACH FEATURE ITEM */
+.feature-item1 {
+  cursor: pointer;
+  padding: 26px 0;
+  border-bottom: 1px solid #e5e7eb;
+
+  display: flex;
+  flex-direction: column;   /* title on top, desc below */
+  align-items: flex-start;
+  gap: 10px;
+
+  transition: all 0.3s ease;
+}
+
+/* LAST ITEM NO BORDER */
+.feature-item1:last-child {
+  border-bottom: none;
+}
+
+/* TITLE */
+.feature-item1 h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.3;
+  transition: color 0.3s ease;
+}
+
+/* DESCRIPTION */
+.feature-item1 p {
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.75;
+  /* max-width: 520px; */
+}
+
+/* ACTIVE + HOVER STATE */
+.feature-item1.active h3,
+.feature-item1:hover h3 {
+  color: #1ba8d4;
+}
+
+/* SUBTLE HOVER LIFT */
+.feature-item1:hover {
+  transform: translateX(6px);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 1200px) {
+  .feature-grid {
+    gap: 60px;
+  }
+}
+
+@media (max-width: 992px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-image {
+    position: relative; /* disable sticky on mobile */
+    top: auto;
+    height: 420px;
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  .feature-section {
+    padding: 70px 0;
+  }
+
+  .feature-item1 h3 {
+    font-size: 20px;
+  }
+
+  .feature-item1 p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 992px) {
+  .feature-section {
+    padding: 70px 0;
+  }
+
+  .careers-title {
+    font-size: 30px;
+    line-height: 1.3;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .feature-image {
+    height: 420px;
+  }
+
+  .feature-item1 {
+    padding: 22px 0;
+  }
+
+  .feature-item1 h3 {
+    font-size: 21px;
+  }
+
+  .feature-item1 p {
+    font-size: 14.5px;
+    line-height: 1.7;
+  }
+}
+
+@media (max-width: 768px) {
+  .feature-section {
+    padding: 30px 16px;
+  }
+
+  /* SECTION TITLE */
+  .careers-title {
+    font-size: 26px;
+    line-height: 1.35;
+    text-align: center;
+    margin-bottom: 26px;
+  }
+
+  /* GRID */
+  .feature-grid {
+    gap: 32px;
+  }
+
+  /* IMAGE */
+  .feature-image {
+    height: 300px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.15);
+  }
+
+  /* CONTENT */
+  .feature-item1 {
+    padding: 20px 0;
+  }
+
+  .feature-item1 h3 {
+    font-size: 19px;
+  }
+
+  .feature-item1 p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  /* REMOVE HOVER SHIFT ON TOUCH */
+  .feature-item1:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .careers-title {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .feature-image {
+    height: 240px;
+  }
+
+  .feature-item1 h3 {
+    font-size: 17px;
+  }
+
+  .feature-item1 p {
+    font-size: 13.5px;
+  }
+}
+
+@media (hover: none) {
+  .feature-item1:hover {
+    transform: none;
+  }
+}

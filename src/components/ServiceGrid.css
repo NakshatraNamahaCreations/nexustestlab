@@ -1,0 +1,190 @@
+/* SECTION */
+.lab-capabilities {
+  padding: 80px 0;
+  background: #f7f9fc;
+}
+
+/* GRID */
+.lab-capabilities__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.capability-card {
+  background: #ffffff;
+  padding: 55px 35px 45px;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+  transition: all 0.35s ease;
+}
+
+.capability-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+}
+
+/* ICON BADGE */
+.capability-icon {
+  width: 78px;
+  height: 78px;
+  background: linear-gradient(135deg, #1ba8d4, #128cb2);
+  color: #ffffff;
+  font-size: 34px;
+  border-radius: 0 0 40px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -55px auto 28px;
+}
+
+/* TEXT */
+.capability-card h4 {
+  font-size: 23px;
+  font-weight: 600;
+  color: #0a2540;
+  margin-bottom: 14px;
+}
+
+.capability-card p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #5f6c7b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .lab-capabilities__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 575px) {
+  .lab-capabilities__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================================
+   TABLET (≤ 1024px)
+================================ */
+@media (max-width: 1024px) {
+  .lab-capabilities {
+    padding: 70px 0;
+  }
+
+  .lab-capabilities__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .capability-card {
+    padding: 50px 30px 40px;
+  }
+
+  .capability-card h4 {
+    font-size: 21px;
+  }
+
+  .capability-card p {
+    font-size: 14.5px;
+  }
+}
+
+/* ================================
+   MOBILE (≤ 768px)
+================================ */
+@media (max-width: 768px) {
+  .lab-capabilities {
+    padding: 60px 16px;
+  }
+
+  .lab-capabilities__grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .capability-card {
+    padding: 45px 24px 36px;
+    text-align: center;
+  }
+
+  /* ICON */
+  .capability-icon {
+    width: 64px;
+    height: 64px;
+    font-size: 26px;
+    margin: -45px auto 22px;
+  }
+
+  .capability-card h4 {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+
+  .capability-card p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+}
+
+/* ================================
+   SMALL MOBILE (≤ 480px)
+================================ */
+@media (max-width: 480px) {
+  .lab-capabilities {
+    padding: 30px 14px;
+  }
+
+  .capability-card {
+    padding: 40px 20px 32px;
+  }
+
+  .capability-icon {
+    width: 58px;
+    height: 58px;
+    font-size: 24px;
+    margin: -40px auto 20px;
+  }
+
+  .capability-card h4 {
+    font-size: 18px;
+  }
+
+  .capability-card p {
+    font-size: 13.5px;
+  }
+}
+
+@media (hover: none) {
+  .capability-card:hover {
+    transform: none;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+  }
+}
+
+/* TABLET (≤ 1024px) */
+@media (max-width: 1024px) {
+  .careers-title1 {
+    font-size: 32px;
+  }
+}
+
+/* MOBILE (≤ 768px) */
+@media (max-width: 768px) {
+  .careers-title1 {
+    font-size: 26px;
+    line-height: 1.3;
+    text-align: center; /* optional but recommended */
+  }
+}
+
+/* SMALL MOBILE (≤ 480px) */
+@media (max-width: 480px) {
+  .careers-title1 {
+    font-size: 22px;
+    line-height: 1.35;
+  }
+}

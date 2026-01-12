@@ -1,0 +1,103 @@
+/* ================================
+   SECTION
+================================ */
+.water-info {
+  padding: 120px 0;
+  background: #eee;
+}
+
+/* GRID */
+.water-info__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 80px;
+}
+
+/* ================================
+   IMAGE
+================================ */
+.water-info__image-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+/* ANGLED MASK */
+.water-info__image-mask {
+  width: 100%;
+  max-width: 420px;
+  clip-path: polygon(
+    12% 0%,
+    100% 0%,
+    88% 100%,
+    0% 88%
+  );
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.18);
+}
+
+.water-info__image-mask img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ================================
+   CONTENT
+================================ */
+.water-info__content h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 18px;
+}
+
+.water-info__content p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #475569;
+  max-width: 600px;
+  margin-bottom: 28px;
+}
+
+/* CHECKLIST */
+.water-info__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.water-info__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 16px;
+  color: #0f172a;
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+
+.water-info__list svg {
+  color: #5b2d8b; /* purple accent like reference */
+  font-size: 20px;
+  margin-top: 3px;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 991px) {
+  .water-info__grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .water-info__image-mask {
+    max-width: 360px;
+  }
+
+  .water-info__content h2 {
+    font-size: 32px;
+  }
+}

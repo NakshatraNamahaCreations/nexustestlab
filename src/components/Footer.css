@@ -1,0 +1,484 @@
+.footer {
+  background: linear-gradient(135deg, #ffffff, #eaf0fa);
+  color: #000000;
+  padding-top: 80px;
+  position: relative;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px 60px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1.2fr 1.2fr;
+  gap: 50px;
+}
+
+/* BRAND */
+.footer-brand img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.footer-brand p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+   font-family: "Lexend", sans-serif;
+}
+
+/* NEWSLETTER */
+.newsletter {
+  display: flex;
+  gap: 8px;
+}
+
+.newsletter input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+   font-family: "Lexend", sans-serif;
+}
+
+.newsletter button {
+  background: #d4d72e;
+  border: none;
+  color: #000000;
+  padding: 0 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* HEADINGS */
+.footer h4 {
+  color: #000000;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 22px;
+   font-family: "Lexend", sans-serif;
+}
+
+/* LINKS */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+   font-family: "Lexend", sans-serif;
+}
+
+.footer-links li {
+  font-size: 15px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+   font-family: "Lexend", sans-serif;
+}
+
+.footer-links li:hover {
+  color: #000000;
+}
+
+/* CONTACT */
+.footer-contact p {
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #000000;
+   font-family: "Lexend", sans-serif;
+}
+
+.footer-contact svg {
+  /* margin-right: 8px; */
+  color: #d4d72e;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  display: flex;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.social-icons span {
+  width: 38px;
+  height: 38px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.social-icons span svg {
+  color: #000000;
+  font-size: 15px;
+}
+
+.social-icons span:hover {
+  background: #d4d72e;
+  transform: translateY(-3px);
+}
+
+/* HOURS */
+.hours-box {
+  background: rgba(255, 255, 255, 0.06);
+  /* padding: 22px; */
+  border-radius: 12px;
+}
+
+.hours-box p {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.hours-box span {
+  width: 10px;
+  height: 10px;
+  background: #d4d72e;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 13px;
+}
+
+/* BACK TO TOP */
+.back-to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 120px;
+  background: #d4d72e;
+  color: #fff;
+  padding: 14px 10px;
+  border-radius: 10px;
+  writing-mode: vertical-rl;
+  cursor: pointer;
+  font-size: 12px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* WHATSAPP */
+.whatsapp-float {
+  position: fixed;
+  right: 22px;
+  bottom: 40px;
+  width: 56px;
+  height: 56px;
+  background: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 26px;
+  z-index: 999;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .back-to-top,
+  .whatsapp-float {
+    right: 12px;
+  }
+}
+
+/* CONTACT */
+.footer-contact .contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  margin-bottom: 14px;
+  color: #000;
+}
+
+.footer-contact .contact-item a {
+  color: #000;
+  text-decoration: none;
+}
+
+.contact-icon {
+  color: #d4d72e;
+  font-size: 16px;
+}
+
+/* OPENING HOURS */
+.footer-hours .hours-card {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.hours-row {
+  display: grid;
+  grid-template-columns: 10px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 15px;
+}
+
+.hours-row:not(:last-child) {
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.1);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #d4d72e;
+  border-radius: 50%;
+}
+
+.status-dot.inactive {
+  background: #999;
+}
+
+.hours-row .day {
+  font-weight: 500;
+}
+
+.hours-row .time {
+  font-weight: 600;
+}
+
+.hours-row.closed {
+  opacity: 0.7;
+}
+
+.opening-hours {
+  color: #000;
+}
+
+/* Section title */
+.opening-title {
+  display: inline-block;
+  background: #e8f1ff;
+  color: #000;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* Card */
+.hours-card-light {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* Each row */
+.hours-item {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  font-size: 15px;
+}
+
+.hours-item:not(:last-child) {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Clock icon */
+.clock-icon {
+  width: 22px;
+  height: 22px;
+  background: #d4d72e;
+  color: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+/* Text */
+.hours-item .day {
+  color: #000;
+  font-weight: 500;
+}
+
+.hours-item .time {
+  color: #000;
+  font-weight: 600;
+}
+
+.hours-card-dark{
+  margin-top: -10px;
+}
+
+
+.footer-links a {
+  color: #000;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #1ba8d4;
+}
+
+@media (max-width: 1024px) {
+  .footer {
+    padding-top: 70px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 50px;
+  }
+
+  .footer-brand img {
+    width: 140px;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding-top: 60px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 0 16px 40px;
+    text-align: center;
+  }
+
+  /* BRAND */
+  .footer-brand img {
+    width: 130px;
+    margin: 0 auto 16px;
+  }
+
+  .footer-brand p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* HEADINGS */
+  .footer h4 {
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  /* LINKS */
+  .footer-links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .footer-links li {
+    font-size: 14px;
+  }
+
+  /* CONTACT */
+  .footer-contact .contact-item {
+    justify-content: center;
+    font-size: 14px;
+  }
+
+  .footer-contact a {
+    font-size: 14px;
+  }
+
+  /* SOCIAL ICONS */
+  .social-icons {
+    justify-content: center;
+    margin-top: 16px;
+  }
+
+  .social-icons span {
+    width: 36px;
+    height: 36px;
+  }
+
+  /* OPENING HOURS */
+  .opening-hours {
+    text-align: center;
+  }
+
+  .hours-card-dark {
+    margin: 0 auto;
+    max-width: 320px;
+  }
+
+  .hours-item {
+    font-size: 14px;
+  }
+
+  /* FOOTER BOTTOM */
+  .footer-bottom {
+    font-size: 12px;
+    padding: 16px;
+  }
+
+  /* FLOATING BUTTONS */
+  .back-to-top {
+    right: 14px;
+    bottom: 100px;
+    padding: 12px 8px;
+    font-size: 11px;
+  }
+
+  .whatsapp-float {
+    right: 14px;
+    bottom: 30px;
+    width: 50px;
+    height: 50px;
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    gap: 30px;
+  }
+
+  .footer-brand p {
+    font-size: 13px;
+  }
+
+  .footer-links li,
+  .footer-contact .contact-item,
+  .hours-item {
+    font-size: 13px;
+  }
+
+  .hours-card-dark {
+    max-width: 100%;
+  }
+
+  .back-to-top {
+    bottom: 90px;
+  }
+}

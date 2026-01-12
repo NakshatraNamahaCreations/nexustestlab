@@ -1,0 +1,145 @@
+/* SECTION */
+.services-section {
+  background: #f8fafc;
+  padding: 90px 0;
+}
+
+/* CONTAINER */
+.services-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+/* SUBTITLE */
+.services-subtitle {
+  color: #04A9D9;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  display: block;
+    font-family: "Lexend", sans-serif;
+}
+
+/* TITLE */
+.services-title {
+  font-size: 40px;
+  font-weight: 800;
+  color: #000000;
+  margin-bottom: 60px;
+    font-family: "Lexend", sans-serif;
+}
+
+/* GRID */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+/* CARD */
+.service-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.06),
+    0 4px 12px rgba(15, 23, 42, 0.04);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* CARD CONTENT */
+.service-content {
+  padding: 36px 32px 28px;
+  text-align: left;
+  position: relative;
+  flex: 1;
+  font-size: 16px;
+    font-family: "Lexend", sans-serif;
+}
+
+/* ICON */
+.service-icon {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  font-size: 42px;
+  color: #04A9D9;
+  opacity: 0.9;
+}
+
+/* HEADING */
+.service-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 18px;
+}
+
+/* DESCRIPTION */
+.service-card p {
+  font-size: 15px;
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+/* LIST */
+.service-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.service-card li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1ba8d4;
+}
+
+.service-card li svg {
+  color: #D4D72E;
+  font-size: 18px;
+}
+
+/* FOOTER */
+.service-footer {
+  padding: 24px 32px 32px;
+  border-top: 1px solid #eef2f7;
+}
+
+/* BUTTON */
+.service-btn {
+  background: #d4d72e00;
+  color: #000000;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  border-top: 1px solid #D4D72E;
+  border-bottom: 1px solid #D4D72E;
+  border-right: 1px solid #D4D72E;
+  border-left:1px solid #D4D72E;
+}
+
+.service-btn-link {
+  text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-title {
+    font-size: 30px;
+  }
+}
